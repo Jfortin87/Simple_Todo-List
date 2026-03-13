@@ -1,5 +1,13 @@
 # Simple Todo List
 
+## Info:
+
+**Website:**
+[A Simple Todo List](https://simple-todolist.noobcode.tech/)
+
+**GitHub Repository:**
+[A Simple Todo List](https://github.com/Jfortin87/Simple_Todo-List)
+
 ## Purpose:
 
 - Beginner project to practice JavaScript DOM manipulation and event handling by creating a simple todo list application.
