@@ -1,0 +1,51 @@
+body {
+  font-family: Arial;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-align: center;
+  color: rgb(8, 8, 8);
+  text-shadow: 1px 2px 5px rgb(121, 120, 120);
+}
+
+input {
+  display: block;
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 1px;
+  height: 30px;
+  width: 250px;
+  margin: 0 auto;
+  margin-top: 5px;
+}
+
+button {
+  display: block;
+  border: 1px solid rgb(2, 126, 2);
+  border-radius: 5px;
+  background-color: rgb(180, 250, 180);
+  color: rgb(2, 126, 2);
+  font-weight: bold;
+  margin: 5px auto;
+  padding: 5px 10px;
+}
+
+#todoList_Cont {
+  border: 1px outset black;
+  border-radius: 10px;
+  background-color: aliceblue;
+  padding: 5px;
+  margin-top: 3rem;
+  box-shadow: 1px 1px 10px 1px black;
+}
+
+#todoList_Cont  li {
+  border: 1px solid black;
+  border-radius: 5px;
+  background-color: white;
+  color: rgb(77, 151, 3);
+  padding: 10px;
+  margin: 5px;
+  cursor: pointer;
+}
