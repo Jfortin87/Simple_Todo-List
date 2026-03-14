@@ -31,7 +31,7 @@ function addTask() {
   // li.style.margin = "5px";
   // li.style.cursor = "pointer";
 
-  //st Append the new Todo to the list
+  //st Append the new Todo to the list using DOM manipulation (.appendChild).
   document.getElementById("taskList").appendChild(li);
   input.value = "";
 }
